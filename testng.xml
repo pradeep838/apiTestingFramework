@@ -1,0 +1,14 @@
+<!DOCTYPE suite>
+<suite name="API Test Suite">
+
+    <listeners>
+        <listener class-name="kumarp.apitesting.listners.ExtentTestListener"/>
+    </listeners>
+
+    <test name="API Tests">
+        <classes>
+            <class name="kumarp.apitesting.testcases.UserTest"/>
+        </classes>
+    </test>
+
+</suite>

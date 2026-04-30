@@ -1,0 +1,31 @@
+├── client/              # Generic HTTP client (ApiClient, RequestBuilder)
+│   │           ├── config/              # Env config loader
+│   │           ├── constants/           # Endpoints, headers, static values
+│   │           ├── filters/             # RestAssured filters (logging, Allure)
+│   │           ├── models/              # Request/Response POJOs
+│   │           ├── services/            # Business layer (UserService, OrderService)
+│   │           ├── utils/               # Common utilities (Json, Auth, Data)
+│   │           └── enums/               # HttpMethod, EnvType, etc.
+│   │
+│   ├── test
+│   │   └── java
+│   │       └── com/api/tests
+│   │           ├── base/                # BaseTest (setup, teardown)
+│   │           ├── testcases/           # Actual test classes
+│   │           ├── listeners/           # TestNG listeners (Allure, Extent)
+│   │           └── dataproviders/       # Test data providers
+│   │
+│   └── test
+│       └── resources
+│           ├── config/
+│           │     ├── qa.properties
+│           │     ├── stage.properties
+│           │     └── prod.properties
+│           │
+│           ├── testdata/               # JSON / CSV payloads
+│           ├── schemas/                # JSON schema validation
+│           └── log4j2.xml             # Logging config
+│
+├── reports/
+│   ├── allure-results/
+│   └── extent-report/
